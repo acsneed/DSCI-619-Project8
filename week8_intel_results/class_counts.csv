@@ -1,0 +1,4 @@
+,buildings,forest,glacier,mountain,sea,street
+train,1972,2044,2163,2261,2046,2144
+validation,219,227,241,251,228,238
+test,437,474,553,525,510,501

@@ -1,0 +1,11 @@
+actual,predicted,errors
+glacier,mountain,55
+mountain,glacier,38
+buildings,street,24
+street,buildings,22
+glacier,sea,14
+mountain,sea,9
+sea,glacier,6
+sea,mountain,5
+sea,buildings,3
+mountain,buildings,2

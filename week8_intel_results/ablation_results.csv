@@ -1,0 +1,9 @@
+ablation,model,val_macro_f1,test_macro_f1,parameters,images_per_second,val_f1_change_pp
+Activation,ReLU CE,0.8309,0.8272,849642,485.3057,-0.3171
+Activation,Swish CE,0.8340,0.8205,849642,372.9474,0.0000
+Activation,HardSwish CE,0.8308,0.8214,849642,372.1509,-0.3249
+Loss,Swish CE,0.8340,0.8205,849642,372.9474,0.0000
+Loss,Swish LabelSmoothing,0.8335,0.8302,849642,382.8651,-0.0488
+Loss,Swish Focal,0.8329,0.8278,849642,372.0861,-0.1098
+Layer,Swish CE,0.834,0.8205,849642,372.9474,0.0000
+Layer,Swish Plain,0.854,0.8582,842342,431.6628,1.9925
