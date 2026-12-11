@@ -1,0 +1,14 @@
+# Core stack for Project 8
+# Colab/Kaggle images already include most of these; pin exact versions with
+# `pip freeze > requirements-lock.txt` inside the runtime you train in.
+torch>=2.2
+torchvision>=0.17
+numpy>=1.26
+pandas>=2.0
+scikit-learn>=1.4
+matplotlib>=3.8
+tqdm>=4.66
+tensorboard>=2.16
+
+# Optional: only needed if KaggleHub is used to fetch the dataset automatically.
+# kagglehub>=0.2

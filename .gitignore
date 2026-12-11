@@ -1,6 +1,21 @@
-.ipynb_checkpoints/
+# Python
 __pycache__/
+*.py[cod]
 .venv/
 .env
+
+# Notebooks / IDE
+.ipynb_checkpoints/
 .DS_Store
-*.pyc
+
+# Data and logs
+data/
+logs/
+*.log
+
+# Model checkpoints / large artifacts
+# Regenerate these by running the notebook, or attach them to the submission release.
+*.pt
+*.pth
+*.ckpt
+checkpoints/
